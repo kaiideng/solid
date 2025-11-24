@@ -1,0 +1,32 @@
+{
+  "name": "solid-rule-engine-editor",
+  "version": "0.0.1",
+  "description": "A real-time collaborative dynamic rule engine editor for SolidJS",
+  "main": "dist/solid-rule-engine-editor.cjs.js",
+  "module": "dist/solid-rule-engine-editor.esm.js",
+  "types": "dist/types/index.d.ts",
+  "type": "module",
+  "sideEffects": false,
+  "scripts": {
+    "build": "rollup -c",
+    "dev": "rollup -c -w",
+    "test": "vitest run",
+    "types": "tsc --project tsconfig.json"
+  },
+  "dependencies": {
+    "solid-js": "^1.7.8",
+    "solid-store": "^1.0.0",
+    "rxjs": "^7.8.1",
+    "konva": "^8.4.3",
+    "react-konva": "^18.2.10"
+  },
+  "devDependencies": {
+    "@rollup/plugin-commonjs": "^25.0.3",
+    "@rollup/plugin-node-resolve": "^15.1.0",
+    "@rollup/plugin-typescript": "^11.1.2",
+    "rollup": "^3.27.2",
+    "rollup-plugin-css-only": "^4.3.0",
+    "typescript": "^5.1.6",
+    "vitest": "^0.34.2"
+  }
+}
