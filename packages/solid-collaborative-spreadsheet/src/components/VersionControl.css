@@ -1,0 +1,248 @@
+.version-control {
+  display: flex;
+  flex-direction: column;
+  flex: 1;
+}
+
+.section-title {
+  font-weight: 600;
+  font-size: 0.875rem;
+  color: #495057;
+  margin-bottom: 0.75rem;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+
+/* 分支管理 */
+.branch-section {
+  margin-bottom: 1.5rem;
+}
+
+.branch-list {
+  margin-bottom: 0.75rem;
+  max-height: 100px;
+  overflow-y: auto;
+}
+
+.branch-item {
+  padding: 0.5rem;
+  background: #f8f9fa;
+  border-radius: 4px;
+  margin-bottom: 0.5rem;
+  cursor: pointer;
+  transition: background-color 0.15s ease-in-out;
+}
+
+.branch-item:hover {
+  background: #e9ecef;
+}
+
+.branch-item.current {
+  background: #e3f2fd;
+  border-left: 3px solid #2196f3;
+}
+
+.branch-name {
+  font-weight: 500;
+  font-size: 0.875rem;
+  color: #212529;
+  margin-bottom: 0.125rem;
+}
+
+.branch-commit {
+  font-size: 0.75rem;
+  color: #6c757d;
+  font-family: 'Courier New', monospace;
+}
+
+.create-branch-btn {
+  width: 100%;
+  padding: 0.5rem;
+  background: #667eea;
+  color: white;
+  border: none;
+  border-radius: 4px;
+  font-size: 0.875rem;
+  cursor: pointer;
+  transition: background-color 0.15s ease-in-out;
+}
+
+.create-branch-btn:hover {
+  background: #5568d3;
+}
+
+/* 版本列表 */
+.version-section {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+}
+
+.version-list {
+  flex: 1;
+  overflow-y: auto;
+}
+
+.no-versions {
+  text-align: center;
+  color: #6c757d;
+  font-size: 0.875rem;
+  padding: 2rem 0;
+}
+
+.version-item {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 0.75rem;
+  border-bottom: 1px solid #f8f9fa;
+  transition: background-color 0.15s ease-in-out;
+}
+
+.version-item:hover {
+  background: #f8f9fa;
+}
+
+.version-item:last-child {
+  border-bottom: none;
+}
+
+.version-info {
+  flex: 1;
+  min-width: 0;
+}
+
+.version-id {
+  font-weight: 500;
+  font-size: 0.875rem;
+  color: #212529;
+  font-family: 'Courier New', monospace;
+  margin-bottom: 0.125rem;
+}
+
+.version-time {
+  font-size: 0.75rem;
+  color: #6c757d;
+  margin-bottom: 0.125rem;
+}
+
+.version-author {
+  font-size: 0.75rem;
+  color: #6c757d;
+}
+
+.version-actions {
+  display: flex;
+  gap: 0.5rem;
+}
+
+.action-btn {
+  width: 28px;
+  height: 28px;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+  font-size: 1rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: background-color 0.15s ease-in-out;
+}
+
+.action-btn.revert {
+  background: #fff3e0;
+  color: #f57c00;
+}
+
+.action-btn.revert:hover {
+  background: #ffe0b2;
+}
+
+.action-btn.compare {
+  background: #e3f2fd;
+  color: #2196f3;
+}
+
+.action-btn.compare:hover {
+  background: #bbdefb;
+}
+
+/* 版本比较模态框 */
+.compare-modal {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background: rgba(0, 0, 0, 0.5);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 1000;
+  padding: 1rem;
+}
+
+.compare-modal > div {
+  background: white;
+  border-radius: 8px;
+  max-width: 600px;
+  width: 100%;
+  max-height: 80vh;
+  overflow: auto;
+}
+
+.compare-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 1rem;
+  border-bottom: 1px solid #e0e0e0;
+}
+
+.compare-header h3 {
+  margin: 0;
+  font-size: 1.125rem;
+  color: #212529;
+}
+
+.close-btn {
+  width: 32px;
+  height: 32px;
+  border: none;
+  background: none;
+  font-size: 1.5rem;
+  cursor: pointer;
+  color: #6c757d;
+  border-radius: 4px;
+  transition: background-color 0.15s ease-in-out;
+}
+
+.close-btn:hover {
+  background: #f8f9fa;
+}
+
+.compare-content {
+  padding: 1rem;
+}
+
+/* 滚动条样式 */
+.branch-list::-webkit-scrollbar,
+.version-list::-webkit-scrollbar {
+  width: 6px;
+}
+
+.branch-list::-webkit-scrollbar-track,
+.version-list::-webkit-scrollbar-track {
+  background: #f1f1f1;
+}
+
+.branch-list::-webkit-scrollbar-thumb,
+.version-list::-webkit-scrollbar-thumb {
+  background: #c1c1c1;
+  border-radius: 3px;
+}
+
+.branch-list::-webkit-scrollbar-thumb:hover,
+.version-list::-webkit-scrollbar-thumb:hover {
+  background: #a8a8a8;
+}
