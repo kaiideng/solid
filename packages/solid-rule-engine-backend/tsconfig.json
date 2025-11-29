@@ -1,0 +1,73 @@
+{
+  "compilerOptions": {
+    /* 基本选项 */
+    "target": "ES2020",                               /* 指定ECMAScript目标版本 */
+    "module": "ESNext",                              /* 指定模块代码生成方式 */
+    "moduleResolution": "node",                      /* 模块解析策略 */
+    "outDir": "./dist",                             /* 编译输出目录 */
+    "rootDir": "./src",                             /* 源代码根目录 */
+    "esModuleInterop": true,                         /* 启用CommonJS和ES模块之间的互操作性 */
+    "forceConsistentCasingInFileNames": true,        /* 强制文件名大小写一致性 */
+    
+    /* 严格类型检查 */
+    "strict": true,                                  /* 启用所有严格类型检查选项 */
+    "noImplicitAny": true,                           /* 不允许隐式any类型 */
+    "strictNullChecks": true,                        /* 启用严格的null检查 */
+    "strictFunctionTypes": true,                     /* 启用严格的函数类型检查 */
+    "strictBindCallApply": true,                     /* 启用严格的bind/call/apply方法检查 */
+    "strictPropertyInitialization": true,            /* 启用严格的属性初始化检查 */
+    "noImplicitThis": true,                          /* 不允许隐式this类型 */
+    
+    /* 额外检查 */
+    "noUnusedLocals": false,                         /* 未使用的局部变量检查 */
+    "noUnusedParameters": false,                     /* 未使用的参数检查 */
+    "noFallthroughCasesInSwitch": true,              /* switch语句中的贯穿检查 */
+    "noImplicitReturns": true,                       /* 函数必须显式返回值 */
+    
+    /* 模块和路径 */
+    "resolveJsonModule": true,                       /* 允许导入JSON模块 */
+    "allowSyntheticDefaultImports": true,            /* 允许从没有默认导出的模块进行默认导入 */
+    "baseUrl": "./src",                             /* 解析非相对模块名的基础目录 */
+    "paths": {                                       /* 模块路径映射 */
+      "@/*": ["*"],
+      "@config/*": ["config/*"],
+      "@controllers/*": ["controllers/*"],
+      "@middleware/*": ["middleware/*"],
+      "@models/*": ["models/*"],
+      "@routes/*": ["routes/*"],
+      "@services/*": ["services/*"],
+      "@utils/*": ["utils/*"]
+    },
+    
+    /* 装饰器 */
+    "experimentalDecorators": true,                  /* 启用装饰器 */
+    "emitDecoratorMetadata": true,                   /* 发出装饰器元数据 */
+    
+    /* 源映射 */
+    "sourceMap": true,                               /* 生成相应的.map文件 */
+    "inlineSourceMap": false,                        /* 生成单个内联源映射 */
+    "declaration": true,                             /* 生成声明文件 */
+    "declarationMap": true,                          /* 为声明文件生成源映射 */
+    
+    /* 其他 */
+    "skipLibCheck": true,                            /* 跳过声明文件的类型检查 */
+    "allowJs": true,                                 /* 允许编译JavaScript文件 */
+    "checkJs": false,                                /* 检查JavaScript文件的类型错误 */
+    "removeComments": false,                         /* 编译时移除注释 */
+    "preserveConstEnums": true,                      /* 保留const枚举声明 */
+    "isolatedModules": true,                         /* 将每个文件视为单独的模块 */
+    "lib": ["ES2020", "DOM", "DOM.Iterable"]      /* 指定要包含在编译中的库文件 */
+  },
+  "include": [
+    "src/**/*.ts",
+    "src/**/*.js",
+    "src/**/*.json"
+  ],
+  "exclude": [
+    "node_modules",
+    "dist",
+    "**/*.test.ts",
+    "**/*.spec.ts"
+  ],
+  "references": []
+}
