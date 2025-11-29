@@ -1,0 +1,30 @@
+{
+  "name": "solid-rule-engine-editor",
+  "version": "1.0.0",
+  "description": "实时协作的动态规则引擎可视化编辑器",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc && vite build",
+    "preview": "vite preview",
+    "test": "vitest"
+  },
+  "dependencies": {
+    "solid-js": "workspace:*",
+    "@solid-primitives/socket.io": "^1.2.0",
+    "@solid-primitives/keyed": "^2.1.0",
+    "@solidjs/router": "^0.10.2",
+    "socket.io-client": "^4.7.2",
+    "d3": "^7.8.5",
+    "uuid": "^9.0.1"
+  },
+  "devDependencies": {
+    "@types/d3": "^7.4.3",
+    "@types/uuid": "^9.0.8",
+    "@vitejs/plugin-react": "^4.2.1",
+    "typescript": "~5.7.2",
+    "vite": "^5.0.11",
+    "vite-plugin-solid": "^2.6.1",
+    "vitest": "^2.1.2"
+  }
+}
